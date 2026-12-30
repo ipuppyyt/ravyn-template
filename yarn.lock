@@ -714,18 +714,18 @@
   resolved "https://registry.yarnpkg.com/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.7.tgz#39ad74594792b94350ba113fee2bd04aae55796f"
   integrity sha512-e6g9aoeXgkZmhXjQAgEYEfZp9Pn7xu/RquJI2SkR+QvAZy6rMP2zUcZJOXcmzAL2/arwQrx69L+3KfkJsqNG7Q==
 
-"@radix-ui/react-slot@^1.5.5":
-  version "1.5.5"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-slot/-/react-slot-1.5.5.tgz#fc8ed68f4a7d03f7b7c96ba9c0549c848f397ce6"
-  integrity sha512-WSboXQ2g6JbF1FlD3bATuRGh5Q7J0Z3jb8I3greNOLc5gb+VngdM3P2iySxOdwLByOACuPpQJd3fsa2lVmbDJQ==
+"@radix-ui/react-slot@^1.5.6":
+  version "1.5.6"
+  resolved "https://registry.yarnpkg.com/@radix-ui/react-slot/-/react-slot-1.5.6.tgz#3effefe8f3b34f3d761b56c7c45423f39c48f6d3"
+  integrity sha512-+5t2MtYBO7toEjd5qM+VbYdRJj7q1pBZm0QuPweGew8zuGNHG8Vkjx6HIjUESQY2IwD87MFqt45iPJDYTRvVig==
   dependencies:
     "@radix-ui/react-compose-refs" "1.1.7"
-    "@radix-ui/utils" "0.0.7"
+    "@radix-ui/utils" "0.0.8"
 
-"@radix-ui/utils@0.0.7":
-  version "0.0.7"
-  resolved "https://registry.yarnpkg.com/@radix-ui/utils/-/utils-0.0.7.tgz#0a6b18b081e0fc6accb3d4a53f93e2bb993239e7"
-  integrity sha512-E3fCkgsyahfkzGT9yUm2ZnY1lniOTxWnQdFRTIF/0gjmYMc4CbhhrqSXtUd5vI0Q36SiDsinqXgVtzM7u34x7A==
+"@radix-ui/utils@0.0.8":
+  version "0.0.8"
+  resolved "https://registry.yarnpkg.com/@radix-ui/utils/-/utils-0.0.8.tgz#b06224ddeaa4893136e5c7b38a998bfaa5dbc450"
+  integrity sha512-gPR3zp3NHMuo43ZrcBil2u5m6VaA3FwA7adu+sX18ZWAiP0DXKq0ImYbgpkP8gD6483kWXXqRpr+ogMxLWjntA==
 
 "@rolldown/pluginutils@1.0.0-beta.27":
   version "1.0.0-beta.27"
